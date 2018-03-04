@@ -8,8 +8,30 @@ to activate, use `theme="nocturnal"`
 
 ## action-slot now renders on the control-bar next to the global-search
 
+## Custom td/row now works differently
+for dynamic td templates the workings have changed to add IE support and to better meet the HTML specification. here's an example of how to do this now: 
+```html
+<vue-good-table
+  :columns="columns"
+  :rows="rows">
+  <template slot="table-row" slot-scope="props">
+    <span v-if="props.column.field == 'age'">
+      age: {{props.row.age}}
+    </span>
+    <span v-else>
+      {{props.formattedRow[props.column.field]}}
+    </span>
+  </template>
+</vue-good-table>
+```
+* The original row object can be accessed via `props.row`
+* The currently displayed table row index can be accessed via `props.index` . 
+* The original row index can be accessed via `props.row.originalIndex`. You can then access the original row object by using `row[props.row.originalIndex]`.
+* The column object can be accessed via `props.column`
+* You can access the formatted row data (for example - formatted date) via `props.formattedRow`
+
 ## Properties deleted 
-Some properties were removed 
+Some properties were removed
 
 ### Table Properties 
 
