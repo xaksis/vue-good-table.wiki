@@ -2,6 +2,10 @@
 ## Styles come separately
 The styles are now separated from the js component. This means it needs to be imported separately. This also means that if you don't want to use vue-good-table's styles, just don't include it 😄 
 
+## Nocturnal theme added 
+![Nocturnal Theme](https://raw.githubusercontent.com/xaksis/vue-good-table/new-build/README/images/vgt-table.nocturnal.png)
+to activate, use `theme="nocturnal"`
+
 ## action-slot now renders on the control-bar next to the global-search
 
 ## Properties deleted 
@@ -51,5 +55,6 @@ pageChanged | on-page-change
 * **on-row-click** - event emitted on row click
 * **on-search** - event emitted on global search change
 * **on-column-filter** - event emitted on column filter change
+* **on-sort-change** - event emitted on sort change
 
 
