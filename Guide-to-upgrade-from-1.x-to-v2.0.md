@@ -1,3 +1,5 @@
+For full documentation refer to: [new build readme](https://github.com/xaksis/vue-good-table/tree/new-build)
+
 # Changes
 ## Styles come separately
 The styles are now separated from the js component. This means it needs to be imported separately. This also means that if you don't want to use vue-good-table's styles, just don't include it 😄 
