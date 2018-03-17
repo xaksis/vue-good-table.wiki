@@ -4,6 +4,22 @@ For full documentation refer to: [new build readme](https://github.com/xaksis/vu
 ## Styles come separately
 The styles are now separated from the js component. This means it needs to be imported separately. This also means that if you don't want to use vue-good-table's styles, just don't include it 😄 
 
+Install with npm:
+```bash
+npm install --save vue-good-table@beta
+```
+
+Import into project:
+```javascript
+import Vue from 'vue';
+
+import VueGoodTable from 'vue-good-table';
+// import the styles 
+import 'vue-good-table/dist/vue-good-table.css'
+
+Vue.use(VueGoodTable);
+```
+
 ## Nocturnal theme added 
 ![Nocturnal Theme](https://raw.githubusercontent.com/xaksis/vue-good-table/new-build/README/images/vgt-table.nocturnal.png)
 to activate, use `theme="nocturnal"`
