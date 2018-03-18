@@ -1,0 +1,7 @@
+Welcome to vue-good-table recipes. Here I'll try to link examples of fully functional examples of common data-table scenarios.
+
+1. [Basic Table](https://jsfiddle.net/aks9800/57a2a4ce/)
+A simple table that showcases the use of columns with different types and rows. It also features a global search.
+
+2. [Checkbox Table](https://jsfiddle.net/aks9800/keLjcssn/)
+A common use-case is to have tables with checkboxes to select rows. This is an example
