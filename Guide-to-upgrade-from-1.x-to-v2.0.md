@@ -20,10 +20,6 @@ import 'vue-good-table/dist/vue-good-table.css'
 Vue.use(VueGoodTable);
 ```
 
-## Nocturnal theme added 
-![Nocturnal Theme](https://raw.githubusercontent.com/xaksis/vue-good-table/new-build/README/images/vgt-table.nocturnal.png)
-to activate, use `theme="nocturnal"`
-
 ## action-slot now renders on the control-bar next to the global-search
 
 ## Custom td/row now works differently
@@ -53,24 +49,18 @@ Some properties were removed
 
 ### Table Properties 
 
+* All global search related properties now reside inside [searchOptions](https://github.com/xaksis/vue-good-table/tree/new-build#search-options)
+* All pagination related properties now reside inside [paginationOptions](https://github.com/xaksis/vue-good-table/tree/new-build#pagination-options)
+* All sort related properties now reside inside (sortOptions)[https://github.com/xaksis/vue-good-table/tree/new-build#sort-options]
+
 * **title** - title can easily be rendered outside the table. There's no good reason to have that as part of the table component especially since action-slot is now moved to the control-bar (next to global-search). Good Bye Title! 
 
 ### Column Properties
 
 * **filterDropdown** - If filterDropdownItems is populated and is an array, we know to use a dropdown instead of an input. This boolean was not necessary and therefore was removed. Good-Bye!
 
-## Property name changes
-I changed several property names to 1. follow recognizable patterns 2. to align them better with what they do. Here's a list: 
-
-**table properties**
-
-| Old Name | New Name |
-|----------|----------|
-| globalSearch | searchEnabled |
-| globalSearchFn | searchFn |
-| globalSearchPlaceholder | searchPlaceholder |
-
-**column properties**
+## Column property name changes and categorization
+Several property names were changed to 1. follow recognizable patterns 2. to align them better with what they do. Here's a list for column properties and their new names: 
 
 | Old Name | New Name |
 |----------|----------|
@@ -89,6 +79,10 @@ Event names were also changed to make them more consistent
 |----------|----------|
 perPageChanged | on-per-page-change
 pageChanged | on-page-change
+
+## Nocturnal theme added 
+![Nocturnal Theme](https://raw.githubusercontent.com/xaksis/vue-good-table/new-build/README/images/vgt-table.nocturnal.png)
+to activate, use `theme="nocturnal"`
 
 ## New events added to support Remote Mode
 
