@@ -51,7 +51,7 @@ Some properties were removed
 
 * All global search related properties now reside inside [searchOptions](https://github.com/xaksis/vue-good-table/tree/new-build#search-options)
 * All pagination related properties now reside inside [paginationOptions](https://github.com/xaksis/vue-good-table/tree/new-build#pagination-options)
-* All sort related properties now reside inside (sortOptions)[https://github.com/xaksis/vue-good-table/tree/new-build#sort-options]
+* All sort related properties now reside inside [sortOptions](https://github.com/xaksis/vue-good-table/tree/new-build#sort-options)
 
 * **title** - title can easily be rendered outside the table. There's no good reason to have that as part of the table component especially since action-slot is now moved to the control-bar (next to global-search). Good Bye Title! 
 
