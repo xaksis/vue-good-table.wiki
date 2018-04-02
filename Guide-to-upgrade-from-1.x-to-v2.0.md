@@ -6,7 +6,7 @@ The styles are now separated from the js component. This means it needs to be im
 
 Install with npm:
 ```bash
-npm install --save vue-good-table@beta
+npm install --save vue-good-table
 ```
 
 Import into project:
@@ -44,10 +44,7 @@ for dynamic td templates the workings have changed to add IE support and to bett
 * The column object can be accessed via `props.column`
 * You can access the formatted row data (for example - formatted date) via `props.formattedRow`
 
-## Properties deleted 
-Some properties were removed
-
-### Table Properties 
+## Properties were re-named/re-categorized
 
 * All global search related properties now reside inside [searchOptions](https://github.com/xaksis/vue-good-table/tree/new-build#search-options)
 * All pagination related properties now reside inside [paginationOptions](https://github.com/xaksis/vue-good-table/tree/new-build#pagination-options)
