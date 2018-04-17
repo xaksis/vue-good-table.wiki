@@ -2,6 +2,8 @@ Welcome to vue-good-table recipes. Here I'll try to link examples of fully funct
 
 1. [Basic Table](https://jsfiddle.net/aks9800/57a2a4ce/) - A simple table that showcases the use of columns with different types and rows. It also features a global search.
 
+1. [Before and After Columns](https://jsfiddle.net/aks9800/hsf0sqf8/) - Table with custom columns before and after regular columns
+
 1. [Checkbox Table](https://jsfiddle.net/aks9800/keLjcssn/) - A common use-case is to have tables with checkboxes to select rows. This is an example
 
 1. [Checkbox Table with Pagination](https://jsfiddle.net/aks9800/dzka5qz0/) - Checkbox table with paging
