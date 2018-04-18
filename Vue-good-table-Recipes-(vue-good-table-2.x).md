@@ -1,4 +1,4 @@
-Welcome to vue-good-table recipes. Here I'll try to link examples of fully functional examples of common data-table scenarios.
+Welcome to vue-good-table recipes. Here I'll try to link fully functional examples of common data-table scenarios.
 
 1. [Basic Table](https://jsfiddle.net/aks9800/57a2a4ce/) - A simple table that showcases the use of columns with different types and rows. It also features a global search.
 
@@ -6,7 +6,7 @@ Welcome to vue-good-table recipes. Here I'll try to link examples of fully funct
 
 1. [Conditional style for cells in a column](https://jsfiddle.net/aks9800/t6vt8q84/) - Using custom cells, one can render conditional styling for cells within that column.
 
-1. [Checkbox Table](https://jsfiddle.net/aks9800/keLjcssn/) - A common use-case is to have tables with checkboxes to select rows. This is an example
+1. [Checkbox Table](https://jsfiddle.net/aks9800/keLjcssn/) - A common use-case is to have tables with checkboxes to select rows. This is an example showcasing how easily you can create a checkbox table with vue-good-table.
 
 1. [Checkbox Table with Pagination](https://jsfiddle.net/aks9800/dzka5qz0/) - Checkbox table with paging
 
